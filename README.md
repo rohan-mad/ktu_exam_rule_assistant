@@ -222,7 +222,3 @@ Open the local URL displayed in the terminal.
 - Expand the evaluation dataset.
 - Deploy a publicly accessible demonstration.
 
-## Author
-
-Rohan Madhav  
-MSc Data Science
