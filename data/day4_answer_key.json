@@ -1,0 +1,107 @@
+[
+  {
+    "id": 1,
+    "question": "I am enrolled as a non-regular candidate. Can I qualify for sports grace marks?",
+    "answerable": true,
+    "expected_answer": "No. Only bona-fide regular candidates qualify.",
+    "expected_citation": "R13.1, p. 15"
+  },
+  {
+    "id": 2,
+    "question": "My university theory finals are worth 600 marks altogether this semester. What is the most I can earn in grace marks across all activities?",
+    "answerable": true,
+    "expected_answer": "30 marks. The semester cap is 5% of the aggregate maximum for university-conducted theory finals: 0.05 x 600.",
+    "expected_citation": "R13.3, p. 15"
+  },
+  {
+    "id": 3,
+    "question": "Which online portal URL should I use to upload my grace marks application?",
+    "answerable": false,
+    "expected_answer": "The supplied rules give no portal URL. Do not invent a URL or assert a portal exists.",
+    "expected_citation": null
+  },
+  {
+    "id": 4,
+    "question": "One of my theory finals is out of 80. What is the cap on grace marks for that paper alone?",
+    "answerable": true,
+    "expected_answer": "8 marks. The per-course ceiling is 10% of that course's end-semester exam maximum: 0.10 x 80.",
+    "expected_citation": "R13.4, p. 15"
+  },
+  {
+    "id": 5,
+    "question": "I passed physics but failed maths; both are theory papers in the same exam. In which direction can my grace marks be moved to help me pass?",
+    "answerable": true,
+    "expected_answer": "From passed physics to failed maths to reach the minimum pass mark. The reverse direction is prohibited.",
+    "expected_citation": "R13.6, p. 15"
+  },
+  {
+    "id": 6,
+    "question": "I've already passed all my papers. Can I move my grace marks around just to get a higher grade?",
+    "answerable": true,
+    "expected_answer": "No. Redistribution is only to obtain the minimum marks for a pass.",
+    "expected_citation": "R13.8, p. 15"
+  },
+  {
+    "id": 7,
+    "question": "I want to move unused grace marks from semester three to semester four. Is that allowed?",
+    "answerable": true,
+    "expected_answer": "No. Redistribution between semesters is prohibited.",
+    "expected_citation": "R13.09, p. 15"
+  },
+  {
+    "id": 8,
+    "question": "I am applying this year. What exact calendar date is the deadline for my grace marks request?",
+    "answerable": false,
+    "expected_answer": "The supplied rules give no calendar date. R13.14 says the University prescribes the time limit.",
+    "expected_citation": null
+  },
+  {
+    "id": 9,
+    "question": "After redistribution I am still one mark short of passing. What else can be added if my board has approved it?",
+    "answerable": true,
+    "expected_answer": "Eligible moderation fixed by the respective board, if any, is awarded in addition to grace marks. No unconditional guarantee of a pass.",
+    "expected_citation": "R13.10, p. 15"
+  },
+  {
+    "id": 10,
+    "question": "For grace marks, does a performance on 30 June fall in the same semester as one on 1 July?",
+    "answerable": true,
+    "expected_answer": "No. 30 June is in the even semester (1 January to 30 June); 1 July is in the odd semester (1 July to 31 December).",
+    "expected_citation": "R13.12, p. 16"
+  },
+  {
+    "id": 11,
+    "question": "My application and documents reached the university one day after its time limit. Will they still consider it?",
+    "answerable": true,
+    "expected_answer": "No. Requests received after the prescribed time limit will not be entertained.",
+    "expected_citation": "R13.14, p. 16"
+  },
+  {
+    "id": 12,
+    "question": "I missed the pass mark in my seminar. Can sports grace marks cover the shortfall?",
+    "answerable": true,
+    "expected_answer": "No. Seminars are excluded even if the student fails.",
+    "expected_citation": "R13.5, p. 15"
+  },
+  {
+    "id": 13,
+    "question": "If my grace marks are approved, how many working days will it take for the marks to appear in my results?",
+    "answerable": false,
+    "expected_answer": "The supplied rules give no processing time. Do not invent a duration.",
+    "expected_citation": null
+  },
+  {
+    "id": 14,
+    "question": "Before any marks are moved around, how are eligible grace marks split among my theory papers?",
+    "answerable": true,
+    "expected_answer": "They are distributed equally across all theory papers of the examination.",
+    "expected_citation": "R13.6, p. 15"
+  },
+  {
+    "id": 15,
+    "question": "Does the grace mark award cover every theory subject in my semester or only a subject I choose?",
+    "answerable": true,
+    "expected_answer": "It covers all theory subjects in the semester.",
+    "expected_citation": "R13.7, p. 15"
+  }
+]

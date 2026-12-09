@@ -1,0 +1,22 @@
+[
+  {
+    "question": "Who should I send my sports grace marks application to?",
+    "expected_rule_id": "R13.14"
+  },
+  {
+    "question": "Can my sports grace marks be used when I retake a failed exam?",
+    "expected_rule_id": "R13.11"
+  },
+  {
+    "question": "I won two sports events in the same semester. Will both achievements count?",
+    "expected_rule_id": "R13.15"
+  },
+  {
+  "question": "I won a medal in two competitions this semester. Can I claim marks for both wins?",
+  "expected_rule_id": "R13.15"
+},
+{
+  "question": "I failed my lab exam. Can my sports grace marks help me pass it?",
+  "expected_rule_id": "R13.5"
+}
+]

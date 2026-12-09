@@ -1,0 +1,4 @@
+pypdf>=5.0.0
+sentence-transformers
+scikit-learn
+streamlit
